@@ -267,19 +267,19 @@ const SITE = {
       ]
     },
     {
-      "id": "fechamento-de-cama-infantil",
-      "name": "Fechamento de cama infantil",
+      "id": "fechamento-de-vaos",
+      "name": "Fechamento de vãos",
       "category": "decoracao",
-      "desc": "Fechamento de vãos de camas suspensas ou quaisquer outros móveis, muito popular atualmente nos quartos infantis. É um detalhe que adiciona um componente lúdico que agrada bastante aos pequenos. A recomendação é que seja feito em corda náutica, um material mais resistente, que aguenta cargas e que pode ser limpo com mais facilidade, uma vez que aceita pano úmido e sabão neutro sem perder a cor ou textura. As cordas de algodão podem ser usadas, mas ciente de que elas podem encardir e manchar com mais facilidade.",
+      "desc": "Fechamento de vãos de camas suspensas ou quaisquer outros móveis, muito popular atualmente nos quartos infantis. É um detalhe que adiciona um componente lúdico que agrada bastante aos pequenos. Pode ser feito em corda náutica para acabamento sofisticado e maior resistência, ou cordas de algodão para quem prefere o visual mais rústico e natural.",
       "materials": [
         "Corda náutica, corda de algodão, ganchos zincados ou inox."
       ],
       "technique": "Macramê, tecelagem",
       "price": "Sob consulta",
       "photos": [
-        "produtos/decoracao/fechamento-de-cama-infantil/fechamento-de-cama-infantil-0.jpeg",
-        "produtos/decoracao/fechamento-de-cama-infantil/fechamento-de-cama-infantil-1.jpeg",
-        "produtos/decoracao/fechamento-de-cama-infantil/fechamento-de-cama-infantil-2.jpeg"
+        "produtos/decoracao/fechamento-de-vaos/fechamento-de-vaos-0.jpeg",
+        "produtos/decoracao/fechamento-de-vaos/fechamento-de-vaos-1.jpeg",
+        "produtos/decoracao/fechamento-de-vaos/fechamento-de-vaos-2.jpeg"
       ]
     }
   ]
