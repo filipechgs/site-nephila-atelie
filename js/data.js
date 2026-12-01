@@ -261,9 +261,9 @@ const SITE = {
       "technique": "Crochê",
       "price": "R$ 332,90",
       "photos": [
-        "produtos/bolsas/matilda/matilda-0.png",
-        "produtos/bolsas/matilda/matilda-1.png",
-        "produtos/bolsas/matilda/matilda-2.png"
+        "produtos/bolsas/matilda/matilda-0.jpeg",
+        "produtos/bolsas/matilda/matilda-1.jpeg",
+        "produtos/bolsas/matilda/matilda-2.jpeg"
       ]
     },
     {
