@@ -267,6 +267,21 @@ const SITE = {
       ]
     },
     {
+      "id": "duo",
+      "name": "Duo",
+      "category": "bolsas",
+      "desc": "Clutch de mão ou necessaire. Você escolhe o uso que mais lhe agrada. Bolsa compacta, mas que carrega o essencial para aquele passeio rápido ou para levar em viagens.",
+      "materials": [
+        "Fio de poliéster. Forro em tecido tricoline ou oxford. Zíper. Alça de mão."
+      ],
+      "technique": "Crochê",
+      "price": "R$ 99,25",
+      "photos": [
+        "produtos/bolsas/duo/duo-0.jpeg",
+        "produtos/bolsas/duo/duo-1.png"
+      ]
+    },
+    {
       "id": "fechamento-de-vaos",
       "name": "Fechamento de vãos",
       "category": "decoracao",
